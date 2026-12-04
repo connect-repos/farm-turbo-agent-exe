@@ -1,4 +1,4 @@
-# farm-turbo-agent-exe-
+# farm-turbo-agent-exe
 
 Repositório **público** que hospeda os instaladores (Releases) do **Farm Turbo Agent**.
 
